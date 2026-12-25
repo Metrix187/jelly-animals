@@ -1,0 +1,11 @@
+{
+  "animal": "pufferfish",
+  "title": "Pufferfish Jellies",
+  "model": "Claude Opus 5.6",
+  "effort": "high",
+  "harness": "Claude Code",
+  "date": "2026-12-24",
+  "skill": "0.1.0",
+  "prompt": "Okay, I just realized, like, I need to get, like, a swarm of you, or at least, like, 3 subagents of Opus 5.6 high to make jelly animals using the jelly animals skill. Because, like, I mean, I have that skill, and I haven't had you make those yet, and I'm sure you do good. So, pick something and get working. I believe in you, bro. / And I know how creative you can be, so be as creative as possible too. Like, ambitious, all that.",
+  "notes": "Three spotted pufferfish that gulp themselves into spiny balls nearly three times their volume, then let the air go and shoot backwards. In the dark they are lanterns that throw their spots across the table. One of five made at once by parallel subagents; the main session, the same model, picked the animal and suggested the signature move."
+}
