@@ -41,6 +41,11 @@ index.html                  the gallery
 | tidepool alpha free | [sea turtle](models/tidepool-alpha-free/sea-turtle/) | high | 0.1.0 |
 | Qwen 4 Max | [bunny](models/qwen-4-max/bunny/) | high | 0.1.0 |
 | GPT 6.2 Sol | [bunny](models/gpt-6-2-sol/bunny/) | high | 0.1.0 |
+| Claude Opus 5.6 | [octopus](models/claude-opus-5-6/octopus/) | high | 0.1.0 |
+| Claude Opus 5.6 | [pufferfish](models/claude-opus-5-6/pufferfish/) | high | 0.1.0 |
+| Claude Opus 5.6 | [hedgehog](models/claude-opus-5-6/hedgehog/) | high | 0.1.0 |
+| Claude Opus 5.6 | [reindeer](models/claude-opus-5-6/reindeer/) | high | 0.1.0 |
+| Claude Opus 5.6 | [elephant](models/claude-opus-5-6/elephant/) | high | 0.1.0 |
 
 ## adding one
 
