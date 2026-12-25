@@ -1,0 +1,11 @@
+{
+  "animal": "starfish",
+  "title": "Starfish Jellies",
+  "model": "Claude Opus 5.6",
+  "effort": "high",
+  "harness": "Claude Code",
+  "date": "2026-12-25",
+  "skill": "0.1.0",
+  "prompt": "Can you try to do a starfish now?",
+  "notes": "Three violet starfish that glide about, cartwheel arm over arm with their faces to you, and hump up over cockles to get the pearls out. Snatch one by an arm and the arm comes off, wriggles away and grows back. In the dark their arm tips light up in turn. Made by a subagent after the first five; the main session, the same model, suggested the moves."
+}
