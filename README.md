@@ -46,6 +46,7 @@ index.html                  the gallery
 | Claude Opus 5.6 | [hedgehog](models/claude-opus-5-6/hedgehog/) | high | 0.1.0 |
 | Claude Opus 5.6 | [reindeer](models/claude-opus-5-6/reindeer/) | high | 0.1.0 |
 | Claude Opus 5.6 | [elephant](models/claude-opus-5-6/elephant/) | high | 0.1.0 |
+| Claude Opus 5.6 | [starfish](models/claude-opus-5-6/starfish/) | high | 0.1.0 |
 
 ## adding one
 
